@@ -1,0 +1,36 @@
+.parent1{
+    display:flex;
+    width:300px;
+    height:300px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+    flex-direction:row;
+}
+.parent2{
+    display:flex;
+    width:300px;
+    height:300px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+    flex-direction:column;
+}
+.parent3{
+    display:flex;
+    width:300px;
+    height:300px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+    flex-direction:row;
+}
+.parent4{
+    display:flex;
+    width:300px;
+    height:300px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+    flex-direction: column;
+}
+.child{
+    flex-basis: 50px;
+    border: 1px solid green;
+}
