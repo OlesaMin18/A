@@ -1,0 +1,23 @@
+.parent{
+    display: flex;
+    border: 1px solid red;
+    height: 200px;
+    margin-bottom: 20px;
+}
+.child{
+    height: 50px;
+    border: 1px solid green;
+    box-sizing: border-box;
+}
+.elem1{
+    width: 700px;
+}
+.elem1 .child{
+    width: 200px;
+}
+.elem2{
+    width: 200px;
+}
+.elem2 .child{
+    width: 100px;
+}
