@@ -1,0 +1,85 @@
+.parent1{
+    width: 500px;
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+}
+.child{
+    height: 50px;
+    border: 1px solid green;
+    box-sizing: border-box;
+}
+.elem1{
+    width: 200px;
+    flex-grow: 3;
+}
+.elem2{
+    width: 100px;
+    flex-grow: 1;
+}
+.elem3{
+    width: 100px;
+    flex-grow: 1;
+}
+.parent2{
+    width: 700px;
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+}
+.elem4{
+    width: 100px;
+    flex-grow: 1;
+}
+.elem5{
+    width: 100px;
+    flex-grow: 2;
+}
+.elem6{
+    width: 200px;
+    flex-grow: 3;
+}
+.parent3{
+    width: 500px;
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+}
+.elem7{
+    width: 100px;
+    flex-grow: 1;
+}
+.elem8{
+    width: 100px;
+    flex-grow: 1;
+}
+.elem9{
+    width: 100px;
+    flex-grow: 1;
+}
+.parent4{
+    width: 1000px;
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+    margin-bottom: 20px;
+}
+.elem10{
+    width: 200px;
+    flex-grow: 1;
+}
+.elem11{
+    width: 100px;
+    flex-grow: 2;
+}
+.elem12{
+    width: 100px;
+    flex-grow: 4;
+}
+.elem13{
+    width: 100px;
+    flex-grow: 3;
+}
