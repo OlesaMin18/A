@@ -1,0 +1,53 @@
+.parent1{
+    display:flex;
+    border: 1pxd solid red;
+    width: 800px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+.child{
+    box-sizing: border-box;
+    height: 80px;
+    border: 1px solid green;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.parent1 .child{
+    width: calc(100% / 3 - 3% * 2 / 3);
+    margin-right: 3%;
+    margin-bottom: 3%;
+}
+.parent1 .child:nth-child(3n){
+    margin-right: 0;
+}
+.parent2{
+    display:flex;
+    border: 1pxd solid red;
+    width: 800px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+.parent2 .child{
+    width:calc(100% / 6 - 0.5% * 5 / 6);
+    margin-right: 0.5%;
+    margin-bottom: 0.5%;
+}
+.parent2 .child:nth-child(3n){
+    margin-right: 0;
+}
+.parent3{
+    display:flex;
+    border: 1pxd solid red;
+    width: 800px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+.parent3 .child{
+    width: calc(100% / 4 - 30% * 3 / 4);
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+.parent3 .child:nth-child(3n){
+    margin-right: 0;
+}
