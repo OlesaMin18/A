@@ -1,0 +1,48 @@
+#parent1{
+    display: grid;
+    border: 2px solid #696969;
+    align-content: start;
+    grid-template-columns: 100px 100px;
+    grid-gap: 10px;
+    padding: 10px;
+    height: 200px;
+    width: 400px;
+}
+#parent1 > div{
+    grid-gap: 10px;
+    padding: 10px;
+    border: 1px solid #696969;
+    box-sizing: border-box;
+}
+#parent2{
+    display: grid;
+    align-content: center;
+    grid-template-columns: 100px 100px;
+    grid-gap: 10px;
+    padding: 10px;
+    border: 2px solid #696969;
+    height: 200px;
+    width: 400px;
+}
+#parent2 > div{
+    grid-gap: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #696969
+}
+#parent3{
+    display: grid;
+    border: 2px solid #696969;
+    align-content: end;
+    grid-template-columns: 100px 100px;
+    grid-gap: 10px;
+    padding: 10px;
+    height: 200px;
+    width: 400px;
+}
+#parent3 > div{
+    grid-gap: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #696969;
+}
