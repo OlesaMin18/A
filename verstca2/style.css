@@ -1,0 +1,107 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.parent1{
+    flex-direction: column;
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    border: 1px solid red;
+}
+.parent1 .child{
+    margin-bottom: column;
+}
+@media(min-width:500px){
+    .parent1{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .parent1 .child{
+        width:49.5%;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+}
+.child{
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+    flex-grow: 1;
+}
+.parent2{
+    flex-direction: column;
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    border: 1px solid red;
+}
+.parent2 .child{
+    margin-bottom: 10px;
+}
+@media(min-width:500px){
+    .parent2{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .parent2 .child{
+        width:32%;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+}
+.parent3{
+    flex-direction: column;
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    border: 1px solid red;
+}
+.parent3 .child{
+    margin-bottom: 10px;
+}
+@media (min-width:500px){
+    .parent3{
+        flex-direction: column;
+    }
+    .parent3 .child:nth-child(1){
+        width: 60%;
+        margin-right: 10px;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+    .parent3 .child:nth-child(2), .parent3 .child:nth-child(3){
+        width: 19%;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+}
+
+.parent4{
+    flex-direction: column;
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    border: 1px solid red;
+}
+.parent4 .child{
+    margin-bottom: 10px;
+}
+@media(min-width:500px){
+    .parent4{
+        flex-direction: column;
+    }
+    .parent4 .child{
+        margin-bottom: 10px;
+    }
+    .parent4 .child:nth-child(1), .parent4 .child:nth-child(3){
+        width: 20%;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+    .parent4 .child:nth-child(2){
+        width: 58%;
+        margin: 0 10px;
+        margin-bottom: 0;
+        flex-grow: 0;
+    }
+}
