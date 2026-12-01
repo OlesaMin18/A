@@ -1,0 +1,71 @@
+.parent1{
+    display:flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 50px auto;
+}
+.child{
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.parent1 .child{
+    width: calc(100% / 1);
+}
+@media (min-width: 400px){
+    .parent1 .child{
+        width: calc(100% / 2);
+    }
+}
+@media (min-width: 400px){
+    .parent1 .child{
+        width: calc(100% / 3);
+    }
+}
+@media (min-width: 400px){
+    .parent1 .child{
+        width: calc(100% / 4);
+    }
+}
+.parent2{
+    display:flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 50px auto;
+}
+.parent2 .child{
+    width: calc(100% / 1);
+}
+@media (min-width: 500px){
+    .parent2 .child{
+        width: calc(100% / 2);
+    }
+}
+@media (min-width: 900px){
+    .parent2 .child{
+        width: calc(100% / 4);
+    }
+}
+.parent3{
+    display:flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 50px auto;
+}
+.parent3 .child{
+    width: calc(100% / 1);
+}
+@media (min-width: 500px){
+    .parent3 .child{
+        width: calc(100% / 3);
+    }
+}
+@media (min-width: 900px){
+    .parent3 .child{
+        width: calc(100% / 6);
+    }
+}
