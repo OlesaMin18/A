@@ -1,0 +1,397 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(232, 221, 238);
+    color: #352648;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main-header {
+    background-color: #69408e;
+    padding: 15px 0;
+}
+
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.logo {
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu-togle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #9f5bc2, #f3c4ff);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero-buttons .btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #fff;
+    color: #7b4dd1;
+}
+
+.btn-outline-primary {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff !important;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.stat-item {
+    flex: 1;
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: #7b4dd1;
+    margin-bottom: 5px;
+}
+
+.stat-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+.section-header h2,
+.section-header h5 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #666;
+    font-size: 16px;
+}
+
+.service {
+    background-color: #f9f9fc;
+    padding: 50px 20px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 900px; /* Уменьшили ширину, чтобы карточки были дальше от краев */
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #fff;
+    padding: 25px 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card svg {
+    width: 32px;
+    height: 32px;
+    color: #7b4dd1;
+    margin-bottom: 10px;
+}
+
+.service-card h5 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: #666;
+}
+
+.testimonials {
+    padding: 50px 20px;
+    background-color: #fff;
+}
+
+.testimonials .testimonials {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    max-width: 800px; /* Ограничили ширину, чтобы карточки не прилипали к краям */
+    margin: 0 auto;
+}
+
+.testimonials-card {
+    background: #f9f9fc;
+    padding: 25px;
+    border-radius: 8px;
+    flex: 1;
+    max-width: 380px;
+    position: relative;
+}
+
+.testimonials-card .quote {
+    font-size: 15px;
+    font-style: italic;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.testimonials-card .client-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.testimonials-card .client-position {
+    font-size: 12px;
+    color: #888888;
+}
+
+.team {
+    background-color: #f2e5f7;
+    padding: 50px 20px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 750px; /* Уменьшили ширину для команды */
+    margin: 0 auto;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+}
+
+.team-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    font-size: 13px;
+    color: #666;
+}
+
+.cta {
+    background: linear-gradient(135deg, #72408b, #ff92c1);
+    padding: 50px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.cta-content h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.cta-content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.cta-content .btn-primary {
+    background-color: #fff;
+    color: #7b4dd1;
+    padding: 10px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.main-footer {
+    background-color: #3e254b;
+    color: #fff;
+    padding: 50px 20px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+
+.footer-about .logo {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.footer-about p {
+    font-size: 13px;
+    color: #9a86a6;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #9a86a6;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.footer-contact p {
+    font-size: 13px;
+    color: #a8a2b2;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #928a9a;
+    font-size: 12px;
+    color: #b6b1c2;
+}
+
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    .menu-togle {
+        display: block;
+    }
+    .stats {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .stat-item {
+        flex: 1 1 40%;
+    }
+    .testimonials .testimonials {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .service-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-content h1 {
+        font-size: 26px;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+}
